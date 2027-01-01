@@ -15,7 +15,7 @@ published sample, then checks three separate things against its output:
 
 Checks 1 and 2 are the identity functions and are expected to agree exactly. Check 3 is
 expected to disagree, and it prints the size of the gap and what causes it. See
-FORMAT_SPEC.md S3.4 and the "What this does not do" section of README.md.
+FORMAT_SPEC.md S3.4 and the "Use it with the Log10x engine" section of README.md.
 
 This regenerates the engine-parity figures quoted in README.md.
 """
