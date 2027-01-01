@@ -1,6 +1,6 @@
 # Log10x pattern-ID format
 
-Log10x gives every log line an ID that stays the same across runs and machines. This repository defines the format and includes a small Python encoder and decoder that run it.
+Log10x gives a log line a pattern ID that stays the same across runs and machines that use the same symbol library. This repository defines the format and includes a small Python encoder and decoder that run it.
 
 Everything here is Python 3, standard library only. There is nothing to install.
 
@@ -45,7 +45,7 @@ decode(e.line, {e.template_hash: e.template})
 | 3 | an encoded line decodes to the original, byte for byte | encode then decode, compare bytes |
 | 4 | vocabulary the library does not hold yields an EMPTY pattern | lines from code that was never compiled |
 
-A line from code outside the library gets an empty pattern and still decodes byte for byte.
+A line whose words are all absent from the library gets an empty pattern and still decodes byte for byte. A large library holds common words, so a line from other code can still get a short pattern.
 
 ## Results
 

@@ -183,7 +183,7 @@ symbols, where a contiguous run of symbol and delimiter tokens is looked up as o
 Both refinements change **which tokens count as symbols**, and therefore change the
 pattern. Neither changes the encoded form, the template, or either hash function. An
 implementation that applies only S3.2 conforms to this document and will produce
-different patterns from the Log10x encoder on the same line. `README.md` measures the
+different patterns from the Log10x encoder on the same line. `tests/engine_parity.py` measures the
 difference.
 
 ## S4. Encoding
